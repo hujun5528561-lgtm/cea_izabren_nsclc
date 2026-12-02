@@ -1,0 +1,55 @@
+# =============================================================================
+# .gitignore for cea_izabren_nsclc (Minimal Reviewer-Ready Public Repository)
+# Excludes generated outputs (reproducible in <2 min via scripts), copyrighted
+# PDFs, unpublished manuscript draft, internal logs/changelogs, and caches.
+# =============================================================================
+
+# 1. Generated outputs & journal submission bundles (recreated locally;
+#    manuscript figures and supplementary tables are submitted via journal portal)
+outputs/
+submission_package/
+submission_package_*/
+
+# 2. Copyrighted primary literature & paywalled standard PDFs (DO NOT redistribute)
+*.pdf
+
+# 3. Unpublished full manuscript drafts & raw Chinese source Excel
+manuscript/Manuscript_*.md
+*.xlsx
+
+# 4. Internal development logs, audit notes, raw screenshots & archives
+00_PROJECT_MAP.md
+CHANGELOG.md
+FINAL_SUBMISSION_AUDIT_*.md
+COMPREHENSIVE_AUDIT_AND_REPRODUCIBILITY_REPORT_*.md
+Final_Evidence_Closure_Audit.md
+Critical_Corrections_Log.md
+Recalculation_Report.md
+Unresolved_Issues.md
+稿件审核意见_*.md
+data_collection_checklist.md
+截图_*.png
+*unredacted*
+governance/
+review/
+_archive/
+evidence/
+99_archive/
+data/archive/
+.workbuddy/
+.workbuddy-ai/
+.vscode/
+.idea/
+
+# 5. Python / R / OS runtime artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.Rhistory
+.RData
+.Rproj.user
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
